@@ -1,6 +1,8 @@
 # Database Documentation Assistant - Wiki
 
-Welcome to the official documentation for the **Database Documentation Assistant** - an AI-powered tool for automated database documentation using Streamlit and Claude AI.
+<img src="https://raw.githubusercontent.com/rahulsahay123/database-documentation-assistant/main/wiki-images/00-app-overview.png" alt="App Overview" width="700">
+
+ Welcome to the official documentation for the **Database Documentation Assistant** - an AI-powered tool for automated database documentation using Streamlit and Claude AI.
 
 ## 📚 Quick Navigation
 
