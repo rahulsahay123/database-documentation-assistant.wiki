@@ -1,6 +1,7 @@
 # User Guide
 
 Complete guide to using all features of the Database Documentation Assistant.
+<img src="https://raw.githubusercontent.com/rahulsahay123/database-documentation-assistant/main/wiki-images/01-ai-chat-tab.png" alt="AI Chat Interface" width="700">
 
 ## Application Overview
 
